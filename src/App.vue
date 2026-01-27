@@ -1,7 +1,7 @@
 <template>
   <div>
     <h2>🔥 Smooth Video Streaming</h2>
-    <VideoPlayer src="http://localhost:3000/videos/index.m3u8" />
+    <VideoPlayer src="http://localhost:3000/videos/master.m3u8" />
   </div>
 </template>
 
