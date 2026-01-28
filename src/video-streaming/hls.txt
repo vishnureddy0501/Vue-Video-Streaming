@@ -1,0 +1,21 @@
+HLS: HTTP Live streaming
+
+| Layer     | Responsibility                           |
+| --------- | ---------------------------------------- |
+| `<video>` | Decoding & rendering                     |
+| `hls.js`  | Streaming, buffering, quality switching  |
+| `Plyr`    | UI / UX (controls, fullscreen, settings) |
+| Vue       | Lifecycle + state                        |
+
+
+preload="metadata"
+---------------------
+Controls how much data loads initially:
+
+| Value      | Meaning                   |
+| ---------- | ------------------------- |
+| `none`     | Load nothing              |
+| `metadata` | Duration, dimensions only |
+| `auto`     | Load entire video         |
+
+
