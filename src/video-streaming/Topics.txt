@@ -1,0 +1,40 @@
+What this code DOES NOT cover (advanced HLS topics)
+
+To truly master HLS, next you should learn:
+
+📡 Live streaming
+
+EXT-X-PROGRAM-DATE-TIME
+
+Sliding window playlists
+
+DVR support
+
+🔐 DRM
+
+Widevine / FairPlay
+
+Encrypted segments
+
+📉 Adaptive Bitrate (ABR)
+
+hls.autoLevelEnabled
+
+Bandwidth estimation
+
+🧠 Buffer strategy
+
+maxBufferLength
+
+maxBufferSize
+
+🧪 Error handling
+hls.on(Hls.Events.ERROR, (event, data) => {})
+
+📊 Analytics
+
+Startup time
+
+Rebuffer ratio
+
+Dropped frames

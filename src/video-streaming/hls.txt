@@ -7,6 +7,19 @@ HLS: HTTP Live streaming
 | `Plyr`    | UI / UX (controls, fullscreen, settings) |
 | Vue       | Lifecycle + state                        |
 
+Native HLS
+----------
+Native HLS present only in safari browser. for rest of the browsers we need to use libraries like hls.js.
+
+if (video.canPlayType('application/vnd.apple.mpegurl')) {
+	video.src = this.src
+}
+
+Safari:
+	No hls.js
+	Native HLS pipeline
+	Most efficient playback
+
 
 preload="metadata"
 ---------------------
@@ -17,5 +30,3 @@ Controls how much data loads initially:
 | `none`     | Load nothing              |
 | `metadata` | Duration, dimensions only |
 | `auto`     | Load entire video         |
-
-
